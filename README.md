@@ -1,1 +1,3 @@
 # Healthcare Billing Software
+
+A Clarity smart contract for managing the complete healthcare revenue cycle. This contract tracks the entire billing workflow from initial charge capture through claim submission to payment posting, with built-in reporting capabilities for providers. Uses separate maps for charges, claims, payments, and provider statistics to maintain clear data separation. The implementation follows industry-standard billing workflows - providers capture charges with service codes and amounts, generate claims linked to specific payers, and post payments with adjustment tracking. Provider stats automatically update throughout the cycle to track total charges, pending amounts, and collected revenue in real-time.
